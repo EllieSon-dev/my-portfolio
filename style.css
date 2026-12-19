@@ -1,0 +1,644 @@
+
+/* =========================================
+   1. 기본 설정
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, "Noto Sans KR", sans-serif;
+    color: #111;
+    background-color: #fff;
+    transition: 0.3s;
+}
+
+
+/* =========================================
+   2. 상단 내비게이션
+========================================= */
+
+.header {
+    width: 100%;
+    min-height: 144px;
+    padding: 0 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #111729;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.logo {
+    color: #fff;
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #f2a6bd;
+}
+
+.theme-btn {
+    padding: 10px 16px;
+    border: 1px solid #53617d;
+    border-radius: 8px;
+    background-color: #26324b;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-btn:hover {
+    background-color: #405477;
+}
+
+
+/* =========================================
+   3. 히어로 배너
+========================================= */
+
+.hero {
+    min-height: 400px;
+    padding: 100px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin-bottom: 26px;
+}
+
+.hero p {
+    color: #647084;
+    font-size: 18px;
+    margin-bottom: 24px;
+    line-height: 1.6;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 14px 24px;
+
+    background-color: #263b68;
+    color: #fff;
+
+    border-radius: 9px;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #e69ab3;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   4. 프로젝트 영역
+========================================= */
+
+.projects-section {
+    max-width: 1128px;
+    margin: 0 auto;
+    padding: 70px 10px 100px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #111729;
+}
+
+.section-description {
+    text-align: center;
+    color: #647084;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.projects {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.project-card {
+    flex: 1;
+    min-width: 0;
+
+    border: 1px solid #dce1eb;
+    border-radius: 12px;
+    overflow: hidden;
+
+    background-color: #fff;
+
+    display: flex;
+    flex-direction: column;
+
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.project-card img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.project-info {
+    flex: 1;
+    min-height: 190px;
+    padding: 24px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.project-info h2 {
+    font-size: 20px;
+    color: #111729;
+    margin-bottom: 12px;
+}
+
+.project-info p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #647084;
+}
+
+
+/* 상세 보기 버튼 */
+
+.detail-btn {
+    margin-top: 18px;
+    padding: 11px 20px;
+
+    background-color: #263b68;
+    color: #fff;
+
+    border: none;
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.detail-btn:hover {
+    background-color: #e69ab3;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   5. JOIN US + CONTACT ME 가로 배치
+========================================= */
+
+.forms-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 24px 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    gap: 40px;
+}
+
+.form-column {
+    flex: 1;
+    min-width: 0;
+    max-width: 540px;
+}
+
+.form-column .section-title {
+    margin-bottom: 12px;
+}
+
+.form-column .section-description {
+    min-height: 24px;
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   6. 회원가입 / 문의하기 폼
+========================================= */
+
+.signup-box,
+.contact-box {
+    width: 100%;
+    padding: 36px;
+
+    background-color: #fff;
+
+    border: 1px solid #e1e6f0;
+    border-radius: 16px;
+
+    box-shadow: 0 5px 20px rgba(30,50,90,0.06);
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 15px;
+    font-weight: 700;
+    color: #26324b;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 15px;
+
+    border: 1px solid #dce1eb;
+    border-radius: 9px;
+
+    font-family: inherit;
+    font-size: 15px;
+
+    background-color: #fff;
+    color: #111;
+
+    transition: 0.25s;
+}
+
+.form-group textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #e69ab3;
+    box-shadow: 0 0 0 3px rgba(230,154,179,0.2);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #aab3c2;
+}
+
+
+/* 에러 메시지 */
+
+.error-message {
+    display: block;
+    min-height: 20px;
+    margin-top: 7px;
+
+    color: #df5275;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+
+/* 폼 제출 버튼 */
+
+.signup-submit-btn {
+    width: 100%;
+    padding: 15px;
+
+    border: none;
+    border-radius: 9px;
+
+    background-color: #263b68;
+    color: #fff;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.signup-submit-btn:hover {
+    background-color: #e69ab3;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   7. 푸터
+========================================= */
+
+footer {
+    padding: 36px 20px;
+    text-align: center;
+
+    background-color: #111729;
+    color: #cbd5e1;
+
+    font-size: 14px;
+}
+
+.top-link {
+    display: inline-block;
+    margin-top: 12px;
+
+    color: #e69ab3;
+    text-decoration: none;
+}
+
+.top-link:hover {
+    color: #fff;
+}
+
+
+/* =========================================
+   8. 프로젝트 상세 팝업
+========================================= */
+
+.hidden {
+    display: none !important;
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0,0,0,0.65);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 2000;
+    padding: 20px;
+}
+
+.modal-box {
+    width: 100%;
+    max-width: 480px;
+    padding: 35px;
+
+    background-color: #263b68;
+    color: #fff;
+
+    border: 1px solid #e69ab3;
+    border-radius: 16px;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+
+    animation: modalShow 0.25s ease;
+}
+
+.modal-box h3 {
+    font-size: 22px;
+    margin-bottom: 18px;
+    color: #fff;
+}
+
+.modal-box p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #e3e9f5;
+    margin-bottom: 25px;
+}
+
+@keyframes modalShow {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   9. 다크 모드
+========================================= */
+
+body.dark-mode {
+    background-color: #111827;
+    color: #f1f5f9;
+}
+
+body.dark-mode .header,
+body.dark-mode footer {
+    background-color: #080d19;
+}
+
+body.dark-mode .hero h1,
+body.dark-mode .section-title {
+    color: #f1f5f9;
+}
+
+body.dark-mode .hero p,
+body.dark-mode .section-description {
+    color: #aab6ca;
+}
+
+body.dark-mode .project-card {
+    background-color: #1e293b;
+    border-color: #334155;
+}
+
+body.dark-mode .project-info h2 {
+    color: #f1f5f9;
+}
+
+body.dark-mode .project-info p {
+    color: #aab6ca;
+}
+
+body.dark-mode .signup-box,
+body.dark-mode .contact-box {
+    background-color: #1e293b;
+    border-color: #334155;
+}
+
+body.dark-mode .form-group label {
+    color: #e2e8f0;
+}
+
+body.dark-mode .form-group input,
+body.dark-mode .form-group textarea {
+    background-color: #111827;
+    border-color: #475569;
+    color: #fff;
+}
+
+body.dark-mode .form-group input::placeholder,
+body.dark-mode .form-group textarea::placeholder {
+    color: #94a3b8;
+}
+
+
+/* 다크 모드 팝업 */
+
+body.dark-mode .modal-box {
+    background-color: #17243e;
+    border-color: #e69ab3;
+}
+
+
+/* =========================================
+   10. 반응형
+========================================= */
+
+@media (max-width: 900px) {
+
+    .header {
+        min-height: 100px;
+        padding: 24px 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo {
+        font-size: 36px;
+    }
+
+    .nav {
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .hero {
+        min-height: 350px;
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+        line-height: 1.4;
+    }
+
+    .projects-section {
+        padding: 60px 24px 80px;
+    }
+
+    .projects {
+        flex-direction: column;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+
+    .project-card img {
+        height: auto;
+        aspect-ratio: 2 / 1;
+    }
+
+    /* 작은 화면에서는 폼 세로 배치 */
+
+    .forms-section {
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .form-column {
+        width: 100%;
+        max-width: 560px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 30px;
+    }
+
+    .nav {
+        gap: 12px;
+    }
+
+    .nav a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+
+    .signup-box,
+    .contact-box {
+        padding: 26px 20px;
+    }
+
+    .forms-section {
+        padding: 60px 20px 80px;
+    }
+
+}
+
+
+/* =========================================
+   11. 키보드 접근성
+========================================= */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #e9a9bf;
+    outline-offset: 3px;
+}
